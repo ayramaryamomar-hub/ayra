@@ -1,6 +1,6 @@
 // School data for Ayra Maryam's app. Updated by Claude from the Grade 3A document and Google Classroom.
 window.SCHOOL = {
-  updated: "2026-12-10",
+  updated: "2026-12-13",
   classroomHome: "https://classroom.google.com/",
   courses: {
     "854633289529": {name: "Hifdh", emoji: "📖"},
@@ -73,12 +73,20 @@ window.SCHOOL = {
   ],
   // Homework from Google Classroom (Ayra Maryam ticks these off)
   homework: [
+    {id: "gc-sci-fa2key", subject: "Science", text: "Check the FA-2 worksheet with the answer key (exam Mon 14 Dec)", due: "2026-12-14", link: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/m/OTAzMTMyNzc2NTUz/details"},
+    {id: "gc-gp-fa2rev", subject: "Global Perspectives", text: "Revise with the FA-2 revision worksheet (exam Tue 15 Dec)", due: "2026-12-15", link: "https://classroom.google.com/c/ODU0NTYwNDg2Mzkz/m/ODk0MjczOTEwMjcz/details"},
+    {id: "gc-math-2d", subject: "Maths", text: "Complete missed notebook work (2D Shapes) and hand in books for correction", due: "", link: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/m/ODk0MjY4MDM0ODU3/details"},
     {id: "gc-gp-ft", subject: "Global Perspectives", text: "Project: Journey of a Fair-Trade Product (25 marks)", due: "", link: "https://classroom.google.com/c/ODU0NTYwNDg2Mzkz/p/OTAyNjEzNTE1ODI3"},
     {id: "gc-ie-rev", subject: "Islamic Education", text: "FA-2 revision worksheet (answer key for Mama)", due: "2026-12-11", link: "https://classroom.google.com/c/ODYyNjA3NTM0ODEx/p/ODk0MDYwNjI4ODkw"},
     {id: "gc-sci-51", subject: "Science", text: "Read 5.1 How we see things, activity page 98", due: "", link: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/a/OTAwNjA3MzYwMjI5/details"}
   ],
   // Latest Google Classroom posts (newest first)
   news: [
+    {c: "854560486393", d: "2026-12-12", t: "GP FA-2 revision worksheet shared. Revise from the GP textbook, notebook and the worksheet. Exam on Tue 15 Dec.", l: "https://classroom.google.com/c/ODU0NTYwNDg2Mzkz/m/ODk0MjczOTEwMjcz/details"},
+    {c: "865208420163", d: "2026-12-12", t: "Maths notebook work from class shared (2D Shapes, Part 2). Complete any missed work and hand in books for correction.", l: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/m/ODk0MjY4MDM0ODU3/details"},
+    {c: "865186142171", d: "2026-12-11", t: "Science FA-2 worksheet answer key shared. Check the worksheet with it before the exam on Mon 14 Dec.", l: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/m/OTAzMTMyNzc2NTUz/details"},
+    {c: "865208420163", d: "2026-12-11", t: "Maths answer keys for Unit 14.2 (Workbook and Learner's Book). Unit 14.1 is left out. Finish missed work and hand in workbooks.", l: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/m/ODk0MDg5NTgxMzU3/details"},
+    {c: "819418113912", d: "2026-12-10", t: "English notebook work for Unit 7, Week 1 shared.", l: "https://classroom.google.com/c/ODE5NDE4MTEzOTEy/m/OTAyMzczNDkyOTEx/details"},
     {c: "865208420163", d: "2026-12-10", t: "Workbooks corrected and returned. Tomorrow bring ONLY Maths notebook, glue stick and scissors (activity lesson). Keep Workbook and Learner's Book at home.", l: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/p/ODk0MjAwMjIwMzMy"},
     {c: "862607534811", d: "2026-12-09", t: "Grade 3 started praying Salah in Jama'ah on 2 Dec. Please practise the Salah duas daily at home.", l: "https://classroom.google.com/c/ODYyNjA3NTM0ODEx/p/OTAyODExMTQ0MTkw"},
     {c: "854560486393", d: "2026-12-08", t: "FA-2 topics: Unit 3 Older and wiser (3.2 to 3.6), Unit 4 A fair trade (4.1, 4.2). Project: Journey of a Fair-Trade Product (25 marks).", l: "https://classroom.google.com/c/ODU0NTYwNDg2Mzkz/p/OTAyNjEzNTE1ODI3"},
