@@ -2,7 +2,7 @@
 (function(){
 const SONGS={
  wake:[{f:'wake-1.mp3',n:'⭐ Favourite'},{f:'wake-2.mp3',n:'💛 Song 2'},{f:'wake-3.mp3',n:'💛 Song 3'}],
- sleep:[{f:'sleep-1.mp3',n:'⭐ Favourite'},{f:'sleep-2.mp3',n:'💜 Song 2'},{f:'sleep-3.mp3',n:'💜 Song 3'}]};
+ sleep:[{f:'sleep-1.mp3',n:'⭐ Favourite'},{f:'sleep-2.mp3',n:'💜 Song 2'}]};
 const KEY='ayra-songs-v1';let st={rep:{wake:false,sleep:true}};
 try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
