@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayra Maryam&#39;s World</title>
+<meta name="claude:search" content="A colourful daily planner app for a Grade 3 child: a star chart of daily tasks and prayers, small-step Qur'an memorising, a pack-my-bag pop-up, homework list, school calendar, subject quizzes and badges. Like a kids' reward chart and school planner in one.">
+<meta name="theme-color" content="#7c5cff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Ayra Maryam">
+<style>
+:root{--a:#7c5cff;--a2:#ff7eb6;--bg:#f6f3ff;--card:#fff;--ink:#2b2350;--soft:#ece6ff;--ok:#22b07d;--warn:#ff9f43}
+body.t-mint{--a:#13a89e;--a2:#7bd389;--bg:#effaf7;--soft:#dbf4ee}
+body.t-peach{--a:#ff6f61;--a2:#ffb26b;--bg:#fff5f0;--soft:#ffe6dc}
+body.t-sky{--a:#3d8bfd;--a2:#6fd3ff;--bg:#f0f6ff;--soft:#dde9ff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"SF Pro Rounded","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:18px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+input,select,textarea{font:inherit;padding:10px 12px;border-radius:12px;border:2px solid var(--soft);background:#fff;width:100%;color:var(--ink)}
+a{color:var(--a)}
+#app{max-width:900px;margin:0 auto;padding:16px 16px calc(110px + env(safe-area-inset-bottom))}
+header.top{display:flex;align-items:center;gap:14px;margin:6px 0 14px}
+.mascot{font-size:54px;line-height:1;filter:drop-shadow(0 4px 6px rgba(0,0,0,.12));animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+h1{font-size:26px;margin:0}
+h2{font-size:22px;margin:22px 0 10px}
+h3{font-size:19px;margin:0 0 8px}
+.sub{opacity:.7;font-size:15px}
+.card{background:var(--card);border-radius:22px;padding:16px 18px;margin:12px 0;box-shadow:0 4px 14px rgba(60,40,140,.08)}
+.card.hl{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff}
+.card.hl .sub{opacity:.9}
+.row{display:flex;align-items:center;gap:12px}
+.grow{flex:1}
+.btn{background:var(--a);color:#fff;padding:12px 18px;border-radius:16px;font-weight:700;min-height:48px}
+.btn.alt{background:var(--soft);color:var(--ink)}
+.btn.white{background:#fff;color:var(--a)}
+.btn.sm{padding:8px 12px;min-height:38px;font-size:15px;border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tick{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:16px;padding:12px;min-height:58px;text-align:left;width:100%;transition:transform .1s}
+.tick:active{transform:scale(.97)}
+.tick .e{font-size:26px}
+.tick.on{background:linear-gradient(135deg,#ffe58a,#ffc94d)}
+.tick.on::after{content:"⭐";margin-left:auto;font-size:22px}
+.tick.on.hrt::after{content:"❤️"}.tick.on.cake::after{content:"🎂"}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;background:var(--soft);font-size:14px;font-weight:600}
+.pill.exam{background:#ffe0e6;color:#c2185b}.pill.holiday{background:#dff7e9;color:#138a55}.pill.event{background:#e3efff;color:#2a62c9}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:#fff;display:flex;justify-content:space-around;padding:8px 6px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.07);z-index:5}
+nav.tabs button{display:flex;flex-direction:column;align-items:center;font-size:13px;font-weight:600;padding:6px 10px;border-radius:14px;min-width:64px}
+nav.tabs button span{font-size:26px}
+nav.tabs button.on{background:var(--soft);color:var(--a)}
+.list>div{padding:12px 0;border-bottom:1px solid var(--soft)}
+.list>div:last-child{border:0}
+.chk{width:30px;height:30px;border-radius:10px;border:3px solid var(--a);display:inline-flex;align-items:center;justify-content:center;flex:none;font-size:18px;background:#fff}
+.chk.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.modal{position:fixed;inset:0;background:rgba(30,20,60,.45);display:flex;align-items:flex-end;justify-content:center;z-index:20;padding:12px}
+.sheet{background:#fff;border-radius:26px;max-width:680px;width:100%;max-height:88vh;overflow:auto;padding:20px 20px 26px;animation:up .25s ease}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.big{font-size:44px}
+.count{font-size:34px;font-weight:800}
+.qopt{display:block;width:100%;text-align:left;background:var(--soft);padding:14px 16px;border-radius:16px;margin:8px 0;font-weight:600;min-height:54px}
+.qopt.right{background:#c9f5dc}.qopt.wrong{background:#ffd6dc}
+.bar{height:12px;background:var(--soft);border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--a2));border-radius:99px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:15px}
+.cal b{font-size:13px;opacity:.6;padding:4px 0}
+.cal div{padding:8px 0;border-radius:10px;min-height:40px}
+.cal .today{outline:3px solid var(--a)}
+.cal .exam{background:#ffe0e6}.cal .holiday{background:#dff7e9}.cal .event{background:#e3efff}.cal .we{opacity:.45}
+.toast{position:fixed;left:50%;top:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:99px;z-index:40;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.chunk{display:flex;align-items:center;gap:10px;padding:10px;border-radius:14px;background:var(--soft);margin:6px 0}
+.chunk.done{background:#d9f7e7}
+.kn-grid{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.kn{display:flex;flex-direction:column;align-items:center;min-width:62px;padding:8px 10px;border-radius:14px;background:var(--soft);border:0;font:inherit;color:inherit}
+.kn b{font-size:30px;line-height:1.3}.kn span{font-size:13px;color:#6a5aa8;text-align:center}
+.arw{font-family:"AmiriQ","Geeza Pro",serif;font-size:28px;line-height:1.6}
+.kn.wide{min-width:120px}.kn.on{background:#ffe08a}
+.ayah{background:#fffdf5;border:1px solid #f0e6c8;border-radius:14px;padding:12px;margin:8px 0}
+@font-face{font-family:"AmiriQ";src:url(amiri-quran.woff2) format("woff2");font-display:swap}
+.ayah .ar{font-size:32px;line-height:2.1;text-align:right;font-family:"AmiriQ","Geeza Pro",serif}
+.ayah .an{font-size:20px;color:#b08a2e}
+.ayah .tr{font-size:17px;color:#5a4a9a;font-style:italic;margin-top:6px}
+.ayah .mn{font-size:16px;margin-top:6px}
+.dots{display:flex;gap:6px}
+.dots i{width:22px;height:22px;border-radius:50%;border:3px solid var(--a);display:block}
+.dots i.on{background:var(--a)}
+.step{background:var(--soft);border-radius:18px;padding:14px;margin:10px 0}
+.badge{text-align:center;padding:12px;border-radius:18px;background:var(--soft)}
+.badge.lock{opacity:.35;filter:grayscale(1)}
+.badge .big{font-size:40px}
+.cert{border:10px double var(--a);border-radius:20px;padding:26px;text-align:center;background:#fffdf5}
+.news{border-left:5px solid var(--a);padding-left:12px}
+.hide{display:none!important}
+@media print{nav.tabs,.noprint{display:none!important}.modal{position:static;background:none}.sheet{max-height:none;box-shadow:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav class="tabs" id="tabs"></nav>
+<script src="data.js"></script>
+<script src="content.js"></script>
+<script src="qtext.js"></script>
+<script src="kannada.js"></script>
+<script src="arabic.js"></script>
+<script src="app.js"></script>
+<script src="songs.js"></script>
+</body>
+</html>
