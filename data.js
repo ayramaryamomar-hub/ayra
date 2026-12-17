@@ -1,6 +1,6 @@
 // School data for Ayra Maryam's app. Updated by Claude from the Grade 3A document and Google Classroom.
 window.SCHOOL = {
-  updated: "2026-12-13",
+  updated: "2026-12-17",
   classroomHome: "https://classroom.google.com/",
   courses: {
     "854633289529": {name: "Hifdh", emoji: "📖"},
@@ -39,7 +39,11 @@ window.SCHOOL = {
   everyday: ["School diary", "Pencil case: 2 sharp pencils, eraser, sharpener, ruler"],
   // Teacher instructions from Google Classroom, by date (YYYY-MM-DD)
   bagNotes: [
-    {from: "2026-12-11", to: "2026-12-11", subject: "Maths", bring: ["Maths notebook", "Glue stick", "Scissors"], leave: ["Maths Workbook", "Maths Learner's Book"], text: "Activity lesson. Bring ONLY Maths notebook, glue and scissors.", replace: true}
+    {from: "2026-12-11", to: "2026-12-11", subject: "Maths", bring: ["Maths notebook", "Glue stick", "Scissors"], leave: ["Maths Workbook", "Maths Learner's Book"], text: "Activity lesson. Bring ONLY Maths notebook, glue and scissors.", replace: true},
+    {from: "2026-12-14", to: "2026-12-15", subject: "Maths", bring: ["Maths notebook", "Maths Learner's Book"], leave: ["Maths Workbook"], text: "Bring ONLY Maths notebook and Learner's Book. Workbook stays at home.", replace: true},
+    {from: "2026-12-16", to: "2027-01-03", subject: "Maths", bring: ["Maths notebook"], leave: ["Maths Learner's Book"], text: "Learner's Book stays at home until Mon 4 Jan. Carry only notebooks.", replace: true},
+    {from: "2027-01-04", to: "2027-01-04", subject: "Maths", bring: ["Maths Learner's Book"], leave: [], text: "Bring the Maths Learner's Book back to school today.", replace: false},
+    {from: "2027-01-05", to: "2027-01-05", subject: "English", bring: ["Holiday Adventure Diary"], leave: [], text: "Bring the completed English Holiday Adventure Diary.", replace: false}
   ],
   // Exams, holidays and events (type: exam, holiday, event). "to" makes a range.
   calendar: [
@@ -73,6 +77,12 @@ window.SCHOOL = {
   ],
   // Homework from Google Classroom (Ayra Maryam ticks these off)
   homework: [
+    {id: "gc-eng-diary", subject: "English", text: "Holiday Adventure Diary: 15-20 minutes a day, parent signs the star chart. Bring on 5 Jan", due: "2027-01-05", link: "https://classroom.google.com/c/ODE5NDE4MTEzOTEy/p/ODkwMzc3MzQyMDYx"},
+    {id: "gc-sci-ws", subject: "Science", text: "Print the worksheets, complete them and stick them in the notebook", due: "", link: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/a/ODk0MzU4MTk1MTcw/details"},
+    {id: "gc-sci-54", subject: "Science", text: "Complete any missed 5.4 notebook and workbook work (answer key shared)", due: "", link: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/m/OTAzNjUxOTE2NjMz/details"},
+    {id: "gc-hifdh-winter", subject: "Hifdh", text: "Winter break: revise and memorise the portions written in the diary / Record Book", due: "2027-01-04", link: "https://classroom.google.com/c/ODU0NjMzMjg5NTI5/a/ODgzOTQwMjAyOTMz/details"},
+    {id: "gc-math-101", subject: "Maths", text: "Unit 10.1: complete missed work and hand in books for correction (answer keys shared)", due: "", link: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/m/OTAyODIwNTA0MzY1/details"},
+    {id: "gc-eng-cups", subject: "English", text: "Complete the spelling, handwriting and punctuation worksheet", due: "", link: "https://classroom.google.com/c/ODE5NDE4MTEzOTEy/p/OTAzMzExMDU4NDUw"},
     {id: "gc-sci-fa2key", subject: "Science", text: "Check the FA-2 worksheet with the answer key (exam Mon 14 Dec)", due: "2026-12-14", link: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/m/OTAzMTMyNzc2NTUz/details"},
     {id: "gc-gp-fa2rev", subject: "Global Perspectives", text: "Revise with the FA-2 revision worksheet (exam Tue 15 Dec)", due: "2026-12-15", link: "https://classroom.google.com/c/ODU0NTYwNDg2Mzkz/m/ODk0MjczOTEwMjcz/details"},
     {id: "gc-math-2d", subject: "Maths", text: "Complete missed notebook work (2D Shapes) and hand in books for correction", due: "", link: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/m/ODk0MjY4MDM0ODU3/details"},
@@ -82,6 +92,15 @@ window.SCHOOL = {
   ],
   // Latest Google Classroom posts (newest first)
   news: [
+    {c: "819418113912", d: "2026-12-16", t: "English holiday diary: do 15-20 minutes a day of neat writing, spelling and a drawing. Parents sign the star chart. Bring it to school on Tue 5 Jan.", l: "https://classroom.google.com/c/ODE5NDE4MTEzOTEy/p/ODkwMzc3MzQyMDYx"},
+    {c: "865186142171", d: "2026-12-16", t: "Science worksheets shared. Print them, complete them and stick them in the Science notebook.", l: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/a/ODk0MzU4MTk1MTcw/details"},
+    {c: "865186142171", d: "2026-12-16", t: "Science 5.4 notebook work and workbook answer key shared. Complete any missed work.", l: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/m/OTAzNjUxOTE2NjMz/details"},
+    {c: "865186142171", d: "2026-12-16", t: "Science 5.3 class notes (Light reflects off different surfaces) shared. If you were absent, copy the notes.", l: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/m/OTAzNjUxMzkxNTc1/details"},
+    {c: "854633289529", d: "2026-12-15", t: "Winter break Hifdh: revise and memorise the portions written in the diary or Record Book. Keep reading Qur'an daily.", l: "https://classroom.google.com/c/ODU0NjMzMjg5NTI5/a/ODgzOTQwMjAyOTMz/details"},
+    {c: "865208420163", d: "2026-12-14", t: "Maths Learner's Book is corrected and returned. Keep it at home and bring it back on Mon 4 Jan. Carry only notebooks.", l: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/p/OTAzMzQ4OTY2ODg5"},
+    {c: "865208420163", d: "2026-12-14", t: "Maths answer keys for Unit 10.1 (Learner's Book and Workbook) shared. Finish missed work and hand in books for correction.", l: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/m/OTAyODIwNTA0MzY1/details"},
+    {c: "819418113912", d: "2026-12-14", t: "English worksheet on spelling, handwriting and punctuation shared. Please complete it carefully.", l: "https://classroom.google.com/c/ODE5NDE4MTEzOTEy/p/OTAzMzExMDU4NDUw"},
+    {c: "865208420163", d: "2026-12-13", t: "Mon 14 and Tue 15 Dec: bring ONLY Maths notebook and Learner's Book. Keep the Maths Workbook at home.", l: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/p/ODk0MTcwNzI0OTM3"},
     {c: "854560486393", d: "2026-12-12", t: "GP FA-2 revision worksheet shared. Revise from the GP textbook, notebook and the worksheet. Exam on Tue 15 Dec.", l: "https://classroom.google.com/c/ODU0NTYwNDg2Mzkz/m/ODk0MjczOTEwMjcz/details"},
     {c: "865208420163", d: "2026-12-12", t: "Maths notebook work from class shared (2D Shapes, Part 2). Complete any missed work and hand in books for correction.", l: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/m/ODk0MjY4MDM0ODU3/details"},
     {c: "865186142171", d: "2026-12-11", t: "Science FA-2 worksheet answer key shared. Check the worksheet with it before the exam on Mon 14 Dec.", l: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/m/OTAzMTMyNzc2NTUz/details"},
