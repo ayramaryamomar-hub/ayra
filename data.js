@@ -1,6 +1,6 @@
 // School data for Ayra Maryam's app. Updated by Claude from the Grade 3A document and Google Classroom.
 window.SCHOOL = {
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   classroomHome: "https://classroom.google.com/",
   courses: {
     "854633289529": {name: "Hifdh", emoji: "📖"},
@@ -43,7 +43,8 @@ window.SCHOOL = {
     {from: "2026-12-14", to: "2026-12-15", subject: "Maths", bring: ["Maths notebook", "Maths Learner's Book"], leave: ["Maths Workbook"], text: "Bring ONLY Maths notebook and Learner's Book. Workbook stays at home.", replace: true},
     {from: "2026-12-16", to: "2027-01-03", subject: "Maths", bring: ["Maths notebook"], leave: ["Maths Learner's Book"], text: "Learner's Book stays at home until Mon 4 Jan. Carry only notebooks.", replace: true},
     {from: "2027-01-04", to: "2027-01-04", subject: "Maths", bring: ["Maths Learner's Book"], leave: [], text: "Bring the Maths Learner's Book back to school today.", replace: false},
-    {from: "2027-01-05", to: "2027-01-05", subject: "English", bring: ["Holiday Adventure Diary"], leave: [], text: "Bring the completed English Holiday Adventure Diary.", replace: false}
+    {from: "2027-01-05", to: "2027-01-05", subject: "English", bring: ["Holiday Adventure Diary"], leave: [], text: "Bring the completed English Holiday Adventure Diary.", replace: false},
+    {from: "2027-01-05", to: "2027-01-05", subject: "Maths", bring: ["3D shapes project"], leave: [], text: "Bring the paper 3D shapes winter project for Maths.", replace: false}
   ],
   // Exams, holidays and events (type: exam, holiday, event). "to" makes a range.
   calendar: [
@@ -77,6 +78,7 @@ window.SCHOOL = {
   ],
   // Homework from Google Classroom (Ayra Maryam ticks these off)
   homework: [
+    {id: "gc-math-3d", subject: "Maths", text: "Winter project: make 5 paper 3D shapes (cylinder, sphere, cuboid, triangular prism, square pyramid) and read the real-life uses PDF", due: "2027-01-05", link: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/m/OTAxNjgzNDYzNDQy/details"},
     {id: "gc-eng-diary", subject: "English", text: "Holiday Adventure Diary: 15-20 minutes a day, parent signs the star chart. Bring on 5 Jan", due: "2027-01-05", link: "https://classroom.google.com/c/ODE5NDE4MTEzOTEy/p/ODkwMzc3MzQyMDYx"},
     {id: "gc-sci-ws", subject: "Science", text: "Print the worksheets, complete them and stick them in the notebook", due: "", link: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/a/ODk0MzU4MTk1MTcw/details"},
     {id: "gc-sci-54", subject: "Science", text: "Complete any missed 5.4 notebook and workbook work (answer key shared)", due: "", link: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/m/OTAzNjUxOTE2NjMz/details"},
@@ -92,6 +94,7 @@ window.SCHOOL = {
   ],
   // Latest Google Classroom posts (newest first)
   news: [
+    {c: "865208420163", d: "2026-12-18", t: "Maths winter project: make 3D shapes from paper (cylinder, sphere, cuboid, triangular prism, square pyramid). Read the PDF on real-life uses. Due Tue 5 Jan.", l: "https://classroom.google.com/c/ODY1MjA4NDIwMTYz/m/OTAxNjgzNDYzNDQy/details"},
     {c: "819418113912", d: "2026-12-16", t: "English holiday diary: do 15-20 minutes a day of neat writing, spelling and a drawing. Parents sign the star chart. Bring it to school on Tue 5 Jan.", l: "https://classroom.google.com/c/ODE5NDE4MTEzOTEy/p/ODkwMzc3MzQyMDYx"},
     {c: "865186142171", d: "2026-12-16", t: "Science worksheets shared. Print them, complete them and stick them in the Science notebook.", l: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/a/ODk0MzU4MTk1MTcw/details"},
     {c: "865186142171", d: "2026-12-16", t: "Science 5.4 notebook work and workbook answer key shared. Complete any missed work.", l: "https://classroom.google.com/c/ODY1MTg2MTQyMTcx/m/OTAzNjUxOTE2NjMz/details"},
